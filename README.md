@@ -33,3 +33,5 @@ The company is currently facing challenges with inventory management. The averag
 
 ## Visualization
 ![Inventory Turnover Trend](visuals/inventory_turnover_trend.png)
+
+*(LLM assistance: Jules / ChatGPT Codex used for code generation)*
