@@ -1,3 +1,4 @@
+# Inventory turnover analysis - generated with Jules (ChatGPT Codex)
 import pandas as pd
 import matplotlib.pyplot as plt
 
